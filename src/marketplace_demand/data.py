@@ -108,3 +108,9 @@ def save_daily_demand(daily: pd.DataFrame, output_path: Path) -> None:
     """Persist the aggregated demand table as CSV."""
     output_path.parent.mkdir(parents=True, exist_ok=True)
     daily.to_csv(output_path, index=False)
+
+
+def save_daily_demand(daily: pd.DataFrame, output_path: Path) -> None:
+    """Persist the aggregated demand table as CSV."""
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    daily.to_csv(output_path, index=False)
